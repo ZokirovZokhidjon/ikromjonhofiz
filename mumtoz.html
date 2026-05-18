@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IKROM HOFIZ - Мумтоз Наволар</title>
+    <style>
+        /* Умумий саҳифа услублари */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Орқа фонга Ўзбекистон обидасини жойлаштириш */
+            background-image: url('https://uzbekistan.travel/storage/app/media/fed/cropped-images/shutterstock_526336663-0-0-0-0-1582805758.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        /* Навигация Менюси СТИЛЛАРИ */
+        .nav {
+            background-color: rgba(0, 0, 0, 0.85);
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+
+        .nav a:hover, .nav a.active {
+            background-color: #ffd700; /* Олтин ранг */
+            color: #000;
+            font-weight: bold;
+        }
+
+        /* Марказий контейнер */
+        .main-container {
+            background-color: rgba(0, 0, 0, 0.75); /* Шаффоф қора фон */
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            max-width: 650px;
+            width: 90%;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+            margin: 40px 0;
+        }
+
+        /* Сарлавҳа услуби */
+        .mumtoz-title {
+            font-size: 2.2em;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #ffd700;
+            border-bottom: 2px solid #ffd700;
+            padding-bottom: 10px;
+        }
+
+        /* Аудио рўйхати блоки */
+        .container-audio {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* Ҳар бир аудио трек учун махсус рамка */
+        .audio-item {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 15px 20px;
+            border-radius: 10px;
+            border-left: 5px solid #ffd700; /* Чап томонидаги олтин чизиқ */
+            text-align: left;
+            transition: transform 0.2s ease;
+        }
+
+        .audio-item:hover {
+            transform: translateX(5px); /* Сичқонча келганда озгина сурилади */
+            background-color: rgba(255, 255, 255, 0.15);
+        }
+
+        .audio-label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #fff;
+        }
+
+        audio {
+            width: 100%;
+            outline: none;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="nav">
+    <a href="index.html">Бош саҳифа</a>
+    <a href="mumtoz.html" class="active">Мумтоз наволар</a>
+    <a href="gelery.html">Галерея</a>
+    <a href="about.html">Икромжон ҳофиз ҳақида</a>
+</div>
+
+<div class="main-container">
+    
+    <div class="mumtoz">
+        <div class="mumtoz-title">Мумтоз Наволар</div>
+        
+        <div class="container-audio">
+            
+            <div class="audio-item">
+                <span class="audio-label">🎵 ЁДИНГДАМУ</span>
+                <audio controls>
+                    <source src="2ЁДИНГДАМУ.mp3" type="audio/mpeg">
+                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
+                </audio>
+            </div>
+
+            <div class="audio-item">
+                <span class="audio-label">🎵 ИККИ КЎЗ</span>
+                <audio controls>
+                    <source src="8ИККИ-КУЗ.mp3" type="audio/mpeg">
+                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
+                </audio>
+            </div>
+
+            <div class="audio-item">
+                <span class="audio-label">🎵 КУЙГАЙ</span>
+                <audio controls>
+                    <source src="КУЙГАЙ.mp3" type="audio/mpeg">
+                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
+                </audio>
+            </div>
+
+            <div class="audio-item">
+                <span class="audio-label">🎵 СЎЛИМ</span>
+                <audio controls>
+                    <source src="СУЛИМ.mp3" type="audio/mpeg">
+                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
+                </audio>
+            </div>
+
+            <div class="audio-item">
+                <span class="audio-label">🎵 ТАНОВОР - 1</span>
+                <audio controls>
+                    <source src="т а н о в о р - 1.mp3" type="audio/mpeg">
+                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
+                </audio>
+            </div>
+
+            <div class="audio-item">
+                <span class="audio-label">🎵 ФЕРУЗ - 1</span>
+                <audio controls>
+                    <source src="ф е р у з - 1.mp3" type="audio/mpeg">
+                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
+                </audio>
+            </div>
+
+            <div class="audio-item">
+                <span class="audio-label">🎵 ФЕРУЗ - 2 (Катта ҳарфда)</span>
+                <audio controls>
+                    <source src="Ф Е Р У З-1.mp3" type="audio/mpeg">
+                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
+                </audio>
+            </div>
+
+            </div>
+    </div>
+</div>
+
+</body>
+</html>

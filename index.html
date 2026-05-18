@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IKROM HOFIZ - Расмий Веб-сайт</title>
+    <style>
+        /* Умумий саҳифа услублари */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Орқа фонга Ўзбекистон обидасини жойлаштириш */
+            background-image: url('https://uzbekistan.travel/storage/app/media/fed/cropped-images/shutterstock_526336663-0-0-0-0-1582805758.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff; /* Барча матн ранглари оқ */
+            display: flex;
+            flex-direction: column; /* Элементларни тепадан пастга текислаш */
+            align-items: center;
+            justify-content: flex-start;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        /* Навигация Менюси СТИЛЛАРИ */
+        .nav {
+            background-color: rgba(0, 0, 0, 0.85); /* Тўқроқ шаффоф фон */
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+
+        /* Сичқонча устига келганда ёки фаол саҳифада тугма ўзгариши */
+        .nav a:hover, .nav a.active {
+            background-color: #ffd700; /* Олтин ранг */
+            color: #000;
+            font-weight: bold;
+        }
+
+        /* Марказий контейнер */
+        .main-container {
+            background-color: rgba(0, 0, 0, 0.75); /* Шаффоф қора фон */
+            padding: 50px 40px;
+            border-radius: 15px;
+            text-align: center;
+            max-width: 600px;
+            width: 90%;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+            margin: 60px 0; /* Тепа ва пастдан масофа */
+        }
+
+        /* Логотип блоки */
+        .logo {
+            margin-bottom: 20px;
+        }
+
+        .logo img {
+            border-radius: 50%;
+            border: 5px solid #ffd700; /* Чегара олтин рангда */
+            object-fit: cover;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        .logo h2 {
+            margin: 20px 0 10px;
+            font-size: 2.5em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #ffd700; /* Исм ҳам чиройли олтин рангда */
+        }
+
+        .welcome-text {
+            font-size: 1.2em;
+            line-height: 1.6;
+            color: #e0e0e0;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- НАВИГАЦИЯ МЕНЮСИ -->
+<div class="nav">
+    <a href="index.html" class="active">Бош саҳифа</a>
+    <a href="mumtoz.html">Мумтоз наволар</a>
+    <a href="gelery.html">Галерея</a>
+    <a href="about.html">Икромжон ҳофиз ҳақида</a>
+</div>
+
+<!-- АСОСИЙ КОНТЕЙНЕР -->
+<div class="main-container">
+    <div class="logo">
+        <!-- Агар "kog.jpg" бўлса, ўз-ўзидан чиқади -->
+        <img src="kog.jpg" alt="IKROMJON HOFIZ" width="180" height="180" onerror="this.src='https://via.placeholder.com/180/000/fff?text=IKROM+HOFIZ'">
+        <h2>IKROMJON HOFIZ</h2>
+    </div>
+
+    <div class="welcome-text">
+        <p>Хуш келибсиз! Ўзбек мумтоз қўшиқчилик санъатининг бетакрор наволари ва жонли ижроларидан баҳраманд бўлинг.</p>
+        <p>Юқоридаги меню орқали қўшиқларни тинглашингиз ёки фотоальбомни томоша қилишингиз мумкин.</p>
+    </div>
+</div>
+
+</body>
+</html>
