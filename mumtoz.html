@@ -10,7 +10,6 @@
             margin: 0;
             padding: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            /* Орқа фонга Ўзбекистон обидасини жойлаштириш */
             background-image: url('https://uzbekistan.travel/storage/app/media/fed/cropped-images/shutterstock_526336663-0-0-0-0-1582805758.jpg');
             background-size: cover;
             background-position: center;
@@ -82,13 +81,13 @@
         .container-audio {
             display: flex;
             flex-direction: column;
-            gap: 20px;
+            gap: 25px;
         }
 
         /* Ҳар бир аудио трек учун махсус рамка */
         .audio-item {
             background-color: rgba(255, 255, 255, 0.1);
-            padding: 15px 20px;
+            padding: 20px;
             border-radius: 10px;
             border-left: 5px solid #ffd700; /* Чап томонидаги олтин чизиқ */
             text-align: left;
@@ -96,23 +95,31 @@
         }
 
         .audio-item:hover {
-            transform: translateX(5px); /* Сичқонча келганда озгина сурилади */
+            transform: translateX(5px);
             background-color: rgba(255, 255, 255, 0.15);
         }
 
         .audio-label {
             display: block;
-            margin-bottom: 8px;
+            margin-bottom: 12px;
             font-size: 1.1em;
             font-weight: bold;
             letter-spacing: 1px;
             color: #fff;
         }
 
+        /* Оқимли плеер рамкаси учун стил (Муқобил вариант) */
+        .drive-player {
+            width: 100%;
+            height: 60px;
+            border: none;
+            border-radius: 30px;
+            background: transparent;
+        }
+
         audio {
             width: 100%;
             outline: none;
-            margin-top: 5px;
         }
     </style>
 </head>
@@ -134,61 +141,40 @@
             
             <div class="audio-item">
                 <span class="audio-label">🎵 ЁДИНГДАМУ</span>
-                <audio controls>
-                    <source src="2ЁДИНГДАМУ.mp3" type="audio/mpeg">
-                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
-                </audio>
+                <iframe src="https://drive.google.com/file/d/1fl7DJOiYLfcB-G_ys6IcY845VRAlhNhM/preview" class="drive-player" allow="autoplay"></iframe>
             </div>
 
             <div class="audio-item">
                 <span class="audio-label">🎵 ИККИ КЎЗ</span>
-                <audio controls>
-                    <source src="8ИККИ-КУЗ.mp3" type="audio/mpeg">
-                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
-                </audio>
+                <iframe src="https://drive.google.com/file/d/15n3PhLZceACSoW-iey371rBLWSpbUGY7/preview" class="drive-player" allow="autoplay"></iframe>
             </div>
 
             <div class="audio-item">
                 <span class="audio-label">🎵 КУЙГАЙ</span>
-                <audio controls>
-                    <source src="КУЙГАЙ.mp3" type="audio/mpeg">
-                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
-                </audio>
+                <iframe src="https://drive.google.com/file/d/1DFus1WHpiKy_o5ikYrgLfkxfp73Mbo56/preview" class="drive-player" allow="autoplay"></iframe>
             </div>
 
             <div class="audio-item">
                 <span class="audio-label">🎵 СЎЛИМ</span>
-                <audio controls>
-                    <source src="СУЛИМ.mp3" type="audio/mpeg">
-                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
-                </audio>
+                <iframe src="https://drive.google.com/file/d/1-NczKOnTMgytXDqMBB-Lyxwi_aC8pjtY/preview" class="drive-player" allow="autoplay"></iframe>
             </div>
 
             <div class="audio-item">
                 <span class="audio-label">🎵 ТАНОВОР - 1</span>
-                <audio controls>
-                    <source src="т а н о в о р - 1.mp3" type="audio/mpeg">
-                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
-                </audio>
+                <iframe src="https://drive.google.com/file/d/1Rp9pa1wAIve-eJIUp79nJLLvlIjhkPnC/preview" class="drive-player" allow="autoplay"></iframe>
             </div>
 
             <div class="audio-item">
                 <span class="audio-label">🎵 ФЕРУЗ - 1</span>
-                <audio controls>
-                    <source src="ф е р у з - 1.mp3" type="audio/mpeg">
-                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
-                </audio>
+                <iframe src="https://drive.google.com/file/d/11JXNT38dmEZs-wVJ_rO_6_L_mStSedGP/preview" class="drive-player" allow="autoplay"></iframe>
             </div>
 
             <div class="audio-item">
-                <span class="audio-label">🎵 ФЕРУЗ - 2 (Катта ҳарфда)</span>
-                <audio controls>
-                    <source src="Ф Е Р У З-1.mp3" type="audio/mpeg">
-                    Сизнинг браузерингиз аудио тегини қўллаб-қувватламайди.
-                </audio>
+                <span class="audio-label">🎵 ФЕРУЗ - 2</span>
+                <iframe src="https://drive.google.com/file/d/1JNuSOAphWLbeRKg4ewUjllRZ0Rf5QGs5/preview" class="drive-player" allow="autoplay"></iframe>
             </div>
 
-            </div>
+        </div>
     </div>
 </div>
 
